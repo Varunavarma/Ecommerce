@@ -1,0 +1,28 @@
+section{
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+img{
+    height: 450px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.accordion{
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.accordion-button{
+    font-weight: 600;
+}
+
+.accordion-body{
+    line-height: 1.8;
+}
+
+h2{
+    font-weight: 700;
+}
